@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 550" preserveAspectRatio="none">
+ <defs>
+  <linearGradient id="far" x2=".07" y2=".92">
+   <stop stop-color="#ffb8c4"/><stop offset=".23" stop-color="#dd8dc0"/><stop offset=".5" stop-color="#a46cc0"/><stop offset="1" stop-color="#775295"/>
+  </linearGradient>
+  <linearGradient id="mid" x2="0" y2=".8">
+   <stop stop-color="#ffbad1"/><stop offset=".12" stop-color="#d492c8"/><stop offset=".55" stop-color="#8158ac"/><stop offset="1" stop-color="#47307b"/>
+  </linearGradient>
+  <linearGradient id="front" x2="0" y2=".85">
+   <stop stop-color="#be85c6"/><stop offset=".22" stop-color="#7854a5"/><stop offset=".8" stop-color="#382567"/><stop offset="1" stop-color="#2a1a55"/>
+  </linearGradient>
+  <radialGradient id="puff" cx=".66" cy="1" r=".95">
+   <stop stop-color="#532582" stop-opacity="0"/><stop offset=".74" stop-color="#f0aed1" stop-opacity=".1"/><stop offset=".96" stop-color="#ffcdca" stop-opacity=".58"/><stop offset="1" stop-color="#ffdfc5" stop-opacity=".8"/>
+  </radialGradient>
+  <linearGradient id="base" x2="0" y2="1">
+   <stop stop-color="#ad73b9"/><stop offset=".19" stop-color="#573785"/><stop offset="1" stop-color="#201543"/>
+  </linearGradient>
+  <filter id="soft" x="-5%" width="110%"><feGaussianBlur stdDeviation="5"/></filter>
+  <path id="bank" d="M-10 49Q51 35 82 104Q137 84 177 161Q210 147 243 174Q307 172 334 238Q412 204 465 279Q491 268 517 295Q577 278 615 342Q702 313 748 400Q820 378 862 409Q911 335 1000 355Q1009 302 1066 298Q1107 248 1174 268Q1203 193 1279 212Q1319 143 1389 163Q1431 96 1490 121Q1512 58 1610 54V620H-10Z"/>
+  <g id="wisps" fill="url(#puff)">
+   <ellipse cx="0" cy="203" rx="132" ry="118"/>
+   <ellipse cx="157" cy="296" rx="123" ry="113"/>
+   <ellipse cx="275" cy="320" rx="83" ry="75"/>
+   <ellipse cx="410" cy="381" rx="120" ry="103"/>
+   <ellipse cx="562" cy="438" rx="127" ry="98"/>
+  </g>
+ </defs>
+ <g filter="url(#soft)" opacity=".53">
+  <use href="#bank" transform="translate(0 -30)" fill="url(#far)" stroke="#ffc0c3" stroke-width="7"/>
+ </g>
+ <use href="#bank" fill="url(#far)" stroke="#ffcdc5" stroke-width="2" opacity=".72"/>
+ <use href="#wisps"/><use href="#wisps" transform="translate(1600 20) scale(-1 1)"/>
+ <path fill="url(#mid)" d="M-10 167Q59 142 100 228Q168 208 196 282Q245 262 281 304Q381 270 419 373Q463 349 504 388Q573 371 610 427Q641 405 677 435Q750 409 813 473Q848 447 892 459Q921 397 990 406Q1031 357 1081 389Q1134 318 1227 337Q1256 278 1320 301Q1351 222 1443 248Q1495 146 1610 181V590H-10Z"/>
+ <use href="#wisps" transform="translate(-55 149) scale(1.08 .94)" opacity=".54"/>
+ <use href="#wisps" transform="translate(1670 131) scale(-1.21 .99)" opacity=".54"/>
+ <path fill="url(#front)" d="M-10 260Q72 244 121 319Q158 308 196 349Q252 338 276 409Q379 356 442 445Q483 431 527 468Q600 438 635 496Q724 465 762 520Q851 477 941 507Q983 455 1040 463Q1092 389 1174 430Q1201 390 1259 397Q1306 308 1386 345Q1427 277 1485 312Q1537 233 1610 261V570H-10Z"/>
+ <path fill="url(#base)" d="M-10 383Q61 333 125 406Q205 392 236 466Q308 419 386 493Q425 472 494 519Q530 501 581 534Q639 497 708 536Q782 510 814 536Q899 504 959 527Q1029 488 1116 505Q1182 450 1269 469Q1292 418 1360 427Q1403 365 1479 396Q1535 323 1610 344V600H-10Z"/>
+</svg>
